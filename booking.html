@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service | CoolBreeze AC Services</title>
+    
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="booking-page">
+    <!-- ==================== BACKGROUND LAYER ==================== -->
+    <!-- Full-page background (AC/cooling theme). Style in CSS via .booking-background. -->
+    <div class="booking-background" role="img" aria-label="AC service background"></div>
+
+    <!-- ==================== OVERLAY LAYER ==================== -->
+    <!-- Dark overlay for readability; used with card for glass-style look. -->
+    <div class="booking-overlay"></div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="booking-main">
+        <section class="booking-card">
+            
+            <!-- Professional branding: title and subtitle -->
+            <header class="booking-header">
+                <i class="fas fa-fan booking-logo" aria-hidden="true"></i>
+                <h1 class="booking-title">Online AC Maintenance &amp; Repair Service System</h1>
+                <p class="booking-subtitle">Book your AC service appointment</p>
+            </header>
+
+            <form class="booking-form" action="#" method="post">
+                <!-- Service selection: Installation, Repair, Gas Refill, Maintenance -->
+                <div class="form-group">
+                    <label for="service">Service Type</label>
+                    <select id="service" name="service" required aria-label="Select service type">
+                        <option value="" disabled selected>Select service</option>
+                        <option value="installation">Installation</option>
+                        <option value="repair">Repair</option>
+                        <option value="gas-refill">Gas Refill</option>
+                        <option value="maintenance">Maintenance</option>
+                    </select>
+                </div>
+
+                <!-- AC type selection -->
+                <div class="form-group">
+                    <label for="ac-type">AC Type</label>
+                    <select id="ac-type" name="ac_type" required aria-label="Select AC type">
+                        <option value="" disabled selected>Select AC type</option>
+                        <option value="split">Split AC</option>
+                        <option value="window">Window AC</option>
+                        <option value="central">Central AC</option>
+                        <option value="cassette">Cassette AC</option>
+                    </select>
+                </div>
+
+                <!-- Date picker -->
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input 
+                        type="date" 
+                        id="date" 
+                        name="date" 
+                        required 
+                        aria-label="Select preferred date"
+                    >
+                </div>
+
+                <!-- Time slot selection -->
+                <div class="form-group">
+                    <label for="time-slot">Time Slot</label>
+                    <select id="time-slot" name="time_slot" required aria-label="Select time slot">
+                        <option value="" disabled selected>Select time slot</option>
+                        <option value="9-12">Morning (9:00 AM - 12:00 PM)</option>
+                        <option value="12-17">Afternoon (12:00 PM - 5:00 PM)</option>
+                        <option value="17-20">Evening (5:00 PM - 8:00 PM)</option>
+                    </select>
+                </div>
+
+                <!-- Service address -->
+                <div class="form-group">
+                    <label for="address">Service Address</label>
+                    <textarea 
+                        id="address" 
+                        name="address" 
+                        rows="3" 
+                        placeholder="Enter your service address" 
+                        required
+                    ></textarea>
+                </div>
+
+                <!-- Problem description -->
+                <div class="form-group">
+                    <label for="problem">Problem Description</label>
+                    <textarea 
+                        id="problem" 
+                        name="problem" 
+                        rows="4" 
+                        placeholder="Describe the issue or requirements"
+                    ></textarea>
+                </div>
+
+                <!-- Estimated price display (empty for now - will be filled by JS/CSS) -->
+                <div class="booking-price-section">
+                    <h3 class="booking-price-title">Estimated Price</h3>
+                    <p class="booking-price-display" aria-live="polite"></p>
+                </div>
+
+                <button type="submit" class="booking-button">Book Service</button>
+            </form>
+
+            <!-- Link back to dashboard/home -->
+            <p class="booking-footer">
+                <a href="index.html" class="booking-home-link"><i class="fas fa-home" aria-hidden="true"></i> Back to Home</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

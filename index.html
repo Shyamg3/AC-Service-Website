@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoolBreeze AC Services | Professional AC Maintenance & Repair</title>
+    
+    <!-- External stylesheet - no inline CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Link for icons (Font Awesome - free CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <!-- Navbar contains logo, navigation links, and CTA button -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- Logo / Brand name -->
+            <a href="index.html" class="logo">
+                <i class="fas fa-fan"></i>
+                <span>CoolBreeze AC</span>
+            </a>
+            
+            <!-- Navigation menu - will be toggled on mobile via JS -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#services" class="nav-link">Services</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="nav-link btn-book">Book Service</a></li>
+            </ul>
+            
+            <!-- Hamburger icon - visible only on mobile (controlled by CSS) -->
+            <button class="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <!-- First thing users see - big heading, tagline, CTA button -->
+    <section id="home" class="hero">
+        <!-- Background image from Unsplash (AC/air conditioning) -->
+        <div class="hero-background"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-heading">Professional AC Maintenance & Repair</h1>
+            <p class="hero-tagline">Keep your cool with expert service. Fast, reliable, and affordable AC solutions for your home and office.</p>
+            <a href="booking.html" class="hero-cta">Get Service Now</a>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <!-- Cards showing our main services -->
+    <section id="services" class="services">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Complete AC solutions for all your needs</p>
+        
+        <div class="services-grid">
+            <!-- Service Card 1: Installation -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Installation</h3>
+                <p>Professional AC installation for new units. We ensure proper setup for maximum efficiency.</p>
+            </div>
+            
+            <!-- Service Card 2: Repair -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <h3>Repair</h3>
+                <p>Quick diagnosis and repair for all AC issues. Our technicians fix it right the first time.</p>
+            </div>
+            
+            <!-- Service Card 3: Gas Refill -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-gas-pump"></i>
+                </div>
+                <h3>Gas Refill</h3>
+                <p>Refrigerant recharge and gas refill services. Restore cooling performance quickly.</p>
+            </div>
+            
+            <!-- Service Card 4: Maintenance -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3>Maintenance</h3>
+                <p>Regular maintenance to extend your AC's life and keep it running smoothly all year.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+    <!-- Features/benefits with icons -->
+    <section id="about" class="why-us">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">Trusted by thousands of satisfied customers</p>
+        
+        <div class="features-grid">
+            <div class="feature-item">
+                <i class="fas fa-clock"></i>
+                <h3>24/7 Availability</h3>
+                <p>Emergency service available round the clock when you need it most.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-certificate"></i>
+                <h3>Certified Technicians</h3>
+                <p>Expert, trained professionals with years of hands-on experience.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-rupee-sign"></i>
+                <h3>Affordable Prices</h3>
+                <p>Transparent pricing with no hidden charges. Best value for your money.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Service Warranty</h3>
+                <p>We stand behind our work with comprehensive service guarantees.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <!-- Customer reviews -->
+    <section class="testimonials">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real feedback from real customers</p>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Excellent service! The technician was professional and fixed my AC in no time. Highly recommend!"</p>
+                <p class="testimonial-author">— Rajesh Kumar, Bangalore</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Got my AC serviced and it's working like new. Reasonable prices and great customer support."</p>
+                <p class="testimonial-author">— Priya Sharma, Hyderabad</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="testimonial-text">"24/7 availability saved us during a summer emergency. Quick response and quality work."</p>
+                <p class="testimonial-author">— Amit Patel, Mumbai</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <!-- Phone, email, and simple form -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">We're here to help. Reach out anytime!</p>
+        
+        <div class="contact-wrapper">
+            <!-- Contact info (phone, email) -->
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <a href="tel:+919876543210">+91 98765 43210</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <a href="mailto:info@coolbreezeac.com">info@coolbreezeac.com</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Simple contact form (frontend only - no backend) -->
+            <form class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                <button type="submit" class="form-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <!-- Links, copyright, social icons -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="index.html#services">Installation</a></li>
+                    <li><a href="index.html#services">Repair</a></li>
+                    <li><a href="index.html#services">Gas Refill</a></li>
+                    <li><a href="index.html#services">Maintenance</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CoolBreeze AC Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>
